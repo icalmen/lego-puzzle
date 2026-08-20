@@ -1,7 +1,7 @@
 {
-  "name": "LEGO Puzzle — Fuji & Momiji",
+  "name": "LEGO Puzzle — Koleksi Pemandangan",
   "short_name": "LEGO Puzzle",
-  "description": "Susun kembali mosaik LEGO dari pemandangan Gunung Fuji dan momiji merah.",
+  "description": "Susun kembali mosaik LEGO dari 9 pemandangan pilihan: gunung, kota, dan lanskap fantasi.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
